@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PALAZZO AURA — Santuario Costiero & Architettura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <div class="scroll-progress-bar" id="scroll-progress"></div>
+  <div class="chapter-indicator">
+    <span id="chapter-num">01</span>
+    <span class="chapter-line"></span>
+    <span>04</span>
+  </div>
+
+  <header class="navbar">
+    <a href="#" class="brand">PALAZZO AURA</a>
+    <nav class="nav-links">
+      <a href="#dimore">Le Dimore</a>
+      <a href="#esperienze">Esperienze</a>
+      <a href="#prenota">Soggiorno</a>
+    </nav>
+    <a href="#prenota" class="nav-cta">Riserva</a>
+  </header>
+
+  <section class="hero-pin" id="hero-pin">
+    <div class="hero-sticky">
+      <img
+        src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=2000&q=85"
+        alt="Piscina a sfioro sul mare Palazzo Aura"
+        class="hero-bg"
+        id="hero-bg"
+      />
+      <div class="hero-shade"></div>
+
+      <div class="hero-split-title">
+        <span class="split-left" id="split-left">PALAZZO</span>
+        <span class="split-right" id="split-right">AURA</span>
+      </div>
+
+      <div class="hero-reveal-card" id="hero-reveal">
+        <p class="eyebrow">COSTA AMALFITANA • 40°38'N</p>
+        <h1>Sospesi tra roccia calcarea e orizzonte marino.</h1>
+        <p class="hero-sub">Scorri per attraversare le stanze scavate nella pietra e i giardini terrazzati a picco sull'acqua.</p>
+      </div>
+
+      <div class="scroll-hint" id="scroll-hint">
+        <span>SCORRI</span>
+        <div class="mouse-wheel"><span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="horizontal-pin" id="dimore">
+    <div class="horizontal-sticky">
+      <div class="horizontal-header">
+        <div>
+          <p class="eyebrow">02 / ARCHITETTURA PRIVATA</p>
+          <h2>Le Quattro Dimore</h2>
+        </div>
+        <p class="scroll-note">Continua a scorrere →</p>
+      </div>
+
+      <div class="horizontal-track" id="horizontal-track">
+        <article class="suite-card" data-cursor="ESPLORA">
+          <div class="suite-media">
+            <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=1200&q=80" alt="Suite Orizzonte" class="parallax-img" />
+          </div>
+          <div class="suite-info">
+            <span class="suite-num">01</span>
+            <h3>Suite Orizzonte</h3>
+            <p>85 m² • Terrazza privata a sbalzo, vasca monolitica in travertino e vista aperta a 180°.</p>
+            <div class="suite-footer">
+              <span>€ 780 / notte</span>
+              <button class="select-suite-btn" data-suite="Suite Orizzonte" data-price="780">Seleziona →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="suite-card" data-cursor="ESPLORA">
+          <div class="suite-media">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80" alt="Villa Scogliera" class="parallax-img" />
+          </div>
+          <div class="suite-info">
+            <span class="suite-num">02</span>
+            <h3>Villa Scogliera</h3>
+            <p>130 m² • Piscina riscaldata scavata nella roccia, accesso diretto alla caletta privata.</p>
+            <div class="suite-footer">
+              <span>€ 1.150 / notte</span>
+              <button class="select-suite-btn" data-suite="Villa Scogliera" data-price="1150">Seleziona →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="suite-card" data-cursor="ESPLORA">
+          <div class="suite-media">
+            <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1200&q=80" alt="Loggia degli Ulivi" class="parallax-img" />
+          </div>
+          <div class="suite-info">
+            <span class="suite-num">03</span>
+            <h3>Loggia degli Ulivi</h3>
+            <p>95 m² • Pergolato botanico con ulivi secolari, doccia emozionale a cielo aperto.</p>
+            <div class="suite-footer">
+              <span>€ 860 / notte</span>
+              <button class="select-suite-btn" data-suite="Loggia degli Ulivi" data-price="860">Seleziona →</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="suite-card" data-cursor="ESPLORA">
+          <div class="suite-media">
+            <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=1200&q=80" alt="Attico Belvedere" class="parallax-img" />
+          </div>
+          <div class="suite-info">
+            <span class="suite-num">04</span>
+            <h3>Attico Belvedere</h3>
+            <p>165 m² • L'intero livello superiore con solarium panoramico e maggiordomo dedicato.</p>
+            <div class="suite-footer">
+              <span>€ 1.490 / notte</span>
+              <button class="select-suite-btn" data-suite="Attico Belvedere" data-price="1490">Seleziona →</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="curtain-pin" id="esperienze">
+    <div class="curtain-sticky">
+      <div class="curtain-text-col">
+        <p class="eyebrow">03 / RITUALI & SENSORIALITÀ</p>
+        <h2>Tre atti di quiete assoluta.</h2>
+
+        <div class="exp-steps">
+          <div class="exp-step active" data-step="0">
+            <span class="step-idx">I</span>
+            <div>
+              <h3>Grotta Termale Ipogea</h3>
+              <p>Acque salsobromoiodiche a 38°C raccolte in una cisterna romana restaurata a lume di candela.</p>
+            </div>
+          </div>
+          <div class="exp-step" data-step="1">
+            <span class="step-idx">II</span>
+            <div>
+              <h3>Tavola della Scogliera</h3>
+              <p>Menu degustazione di sette portate basato sul pescato notturno e agrumi dei nostri terrazzamenti.</p>
+            </div>
+          </div>
+          <div class="exp-step" data-step="2">
+            <span class="step-idx">III</span>
+            <div>
+              <h3>Navigazione al Crepuscolo</h3>
+              <p>Riva d'epoca privato con skipper per raggiungere le baie accessibili esclusivamente via mare.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="curtain-visual-col">
+        <div class="curtain-layer layer-0">
+          <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=1200&q=80" alt="Grotta Termale" />
+        </div>
+        <div class="curtain-layer layer-1" id="curtain-1">
+          <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=1200&q=80" alt="Ristorante Scogliera" />
+        </div>
+        <div class="curtain-layer layer-2" id="curtain-2">
+          <img src="https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=crop&w=1200&q=80" alt="Navigazione Privata" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="booking-section" id="prenota">
+    <div class="booking-container">
+      <div class="booking-intro">
+        <p class="eyebrow">04 / DISPONIBILITÀ ESCLUSIVA</p>
+        <h2>Componi il tuo soggiorno</h2>
+        <p>Solo dodici dimore disponibili per preservare il silenzio e l'intimità di ogni ospite.</p>
+      </div>
+
+      <form class="booking-card" id="hotel-booking-form">
+        <div class="form-grid">
+          <div class="field">
+            <label for="suite-select">Dimora scelta</label>
+            <select id="suite-select">
+              <option value="780" data-name="Suite Orizzonte">Suite Orizzonte (€ 780 / notte)</option>
+              <option value="1150" data-name="Villa Scogliera">Villa Scogliera (€ 1.150 / notte)</option>
+              <option value="860" data-name="Loggia degli Ulivi">Loggia degli Ulivi (€ 860 / notte)</option>
+              <option value="1490" data-name="Attico Belvedere">Attico Belvedere (€ 1.490 / notte)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="nights-input">Numero di notti</label>
+            <input type="number" id="nights-input" min="1" max="21" value="3" />
+          </div>
+
+          <div class="field">
+            <label for="guests-select">Ospiti</label>
+            <select id="guests-select">
+              <option value="2">2 Adulti</option>
+              <option value="1">1 Adulto</option>
+              <option value="3">3 Ospiti</option>
+              <option value="4">4 Ospiti</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="checkin-date">Data di arrivo</label>
+            <input type="date" id="checkin-date" required />
+          </div>
+        </div>
+
+        <div class="price-summary">
+          <div>
+            <span class="summary-label">Stima soggiorno (colazione e spa inclusi)</span>
+            <strong class="summary-total" id="stay-total">€ 2.340</strong>
+          </div>
+          <button type="submit" class="btn-gold">Richiedi Disponibilità</button>
+        </div>
+
+        <p class="booking-feedback" id="hotel-feedback"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <span>PALAZZO AURA</span>
+    <span>Concept Interattivo Scroll-Driven • Portfolio Web Development</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
